@@ -9,9 +9,6 @@ description = "A pure Python GPS track format converter supporting KML, GPX, FIT
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-authors = [
-    { name = "Your Name", email = "your.email@example.com" }
-]
 keywords = ["gps", "gpx", "kml", "fit", "tcx", "converter", "track"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -39,10 +36,10 @@ dev = [
 trailkit = "gtrailkitcli:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/trailkit"
-Documentation = "https://github.com/yourusername/trailkit#readme"
-Repository = "https://github.com/yourusername/trailkit"
-Issues = "https://github.com/yourusername/trailkit/issues"
+Homepage = "https://github.com/ligj1706/trailkit"
+Documentation = "https://github.com/ligj1706/trailkit#readme"
+Repository = "https://github.com/ligj1706/trailkit"
+Issues = "https://github.com/ligj1706/trailkit/issues"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
